@@ -1,4 +1,4 @@
 Struct Student {
-
+	char name[20] = "";
 
 };
